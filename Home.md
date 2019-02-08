@@ -14,3 +14,15 @@ Our basic design will be a potato gun launcher. The launcher will be made out of
 -Power Hub
 
 -Battery
+
+-Igniter
+
+-Nails
+
+-2 inch PVC pipe
+
+-4 to 2 PVC reducer
+
+-4 inch PVC pipe
+
+-4 inch plug
