@@ -32,5 +32,6 @@ Our basic design will be a potato gun launcher. The launcher will be made out of
 -Screws and nuts
 
 -Green insulation
+
 ##Brainstorm ideas
 ![](https://mail.google.com/mail/u/0/#inbox?projector=1))
