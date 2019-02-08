@@ -1,6 +1,6 @@
 Welcome to the Pi-in-the-sky wiki!
 
-For our project we will be launching a Raspberry Pi into the air. While it is in the air it will collect acceleration data. When it reaches the highest point of in arc it will make a noise.
+For our project, we will be launching a Raspberry Pi into the air. While it is in the air it will collect acceleration data. When it reaches the highest point of in arc it will make a noise.
 
 # Planning
 ## Design
@@ -32,4 +32,5 @@ Our basic design will be a potato gun launcher. The launcher will be made out of
 -Screws and nuts
 
 -Green insulation
-
+##Brainstorm ideas
+![](https://mail.google.com/mail/u/0/#inbox?projector=1))
