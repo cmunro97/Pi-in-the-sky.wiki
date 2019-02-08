@@ -26,3 +26,10 @@ Our basic design will be a potato gun launcher. The launcher will be made out of
 -4 inch PVC pipe
 
 -4 inch plug
+
+-Acrylic
+
+-Screws and nuts
+
+-Green insalation
+
