@@ -1,4 +1,4 @@
-![](http://wiki.chssigma.com/images/thumb/5/5f/IMG_8643.jpeg/500px-IMG_8643.jpeg)Welcome to the Pi-in-the-sky wiki!
+Welcome to the Pi-in-the-sky wiki!
 
 For our project, we will be launching a Raspberry Pi into the air. While it is in the air it will collect acceleration data. When it reaches the highest point of in arc it will make a noise.
 
@@ -34,4 +34,4 @@ Our basic design will be a potato gun launcher. The launcher will be made out of
 -Green insulation
 
 ## Brainstorm ideas
-![](http://wiki.chssigma.com/images/thumb/5/5f/IMG_8643.jpeg/500px-IMG_8643.jpeg)
+![](http://wiki.chssigma.com/images/thumb/0/08/IMG_3470.jpg/450px-IMG_3470.jpg)
