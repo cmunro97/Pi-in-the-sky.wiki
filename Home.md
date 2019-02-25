@@ -40,6 +40,22 @@ March 1 - Have started on code and solid works for capsule
 
 March 8 - Continue on code and solid works for capsule 
 
+March 15 - Done with capsule continue on code 
+
+March 22 - continue on code
+
+March 27 - continue on code
+
+March 28 - April 7 SPRING BREAK
+
+April 12 - Continue on code 
+
+April 14 - Make Potato Gun 
+
+April 19 - Finishing touches on code  
+
+April 26 - First test!!
+
 
 ## Brainstorm ideas
 ![](http://wiki.chssigma.com/images/thumb/0/08/IMG_3470.jpg/450px-IMG_3470.jpg) ![](http://wiki.chssigma.com/images/thumb/4/4c/IMG_3469.jpg/450px-IMG_3469.jpg)
