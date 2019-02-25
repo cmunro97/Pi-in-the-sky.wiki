@@ -33,6 +33,12 @@ Our basic design will be a potato gun launcher. The launcher will be made out of
 
 -Green insulation
 
+## Schedule 
+February 22 - Finish schedule 
+March 1 - Have started on code and solid works for capsule 
+March 8 - Continue on code and solid works for capsule 
+
+
 ## Brainstorm ideas
 ![](http://wiki.chssigma.com/images/thumb/0/08/IMG_3470.jpg/450px-IMG_3470.jpg) ![](http://wiki.chssigma.com/images/thumb/4/4c/IMG_3469.jpg/450px-IMG_3469.jpg)
 
