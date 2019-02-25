@@ -58,7 +58,9 @@ April 26 - First test!!
 
 
 ## Brainstorm ideas
-[](http://wiki.chssigma.com/images/thumb/0/08/IMG_3470.jpg/450px-IMG_3470.jpg) 
-[](http://wiki.chssigma.com/images/thumb/4/4c/IMG_3469.jpg/450px-IMG_3469.jpg)
+
+![](http://wiki.chssigma.com/images/thumb/0/08/IMG_3470.jpg/450px-IMG_3470.jpg) 
+
+![](http://wiki.chssigma.com/images/thumb/4/4c/IMG_3469.jpg/450px-IMG_3469.jpg)
 
 
