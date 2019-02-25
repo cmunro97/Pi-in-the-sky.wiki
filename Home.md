@@ -35,7 +35,9 @@ Our basic design will be a potato gun launcher. The launcher will be made out of
 
 ## Schedule 
 February 22 - Finish schedule 
+
 March 1 - Have started on code and solid works for capsule 
+
 March 8 - Continue on code and solid works for capsule 
 
 
