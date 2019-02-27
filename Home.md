@@ -42,9 +42,9 @@ March 8 - Continue on code and solid works for capsule
 
 March 15 - Done with capsule continue on code 
 
-March 22 - continue on code and make any necessary tweaks to the capsule design
+March 22 - Continue on code and make any necessary tweaks to the capsule design
 
-March 27 - continue on code
+March 27 - Continue on code
 
 March 28 - April 7 SPRING BREAK
 
