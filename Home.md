@@ -1,11 +1,11 @@
 Welcome to the Pi-in-the-sky wiki!
 
-For our project, we will be launching a Raspberry Pi into the air. While it is in the air it will collect acceleration data. When it reaches the highest point of in arc it will make a noise.
+For our project, we will be launching a Raspberry Pi into the air. While it is in the air it will collect acceleration data. When it reaches the highest point of its arc it will make a noise.
 
 # Planning
 ## Design
 ![](https://i.pinimg.com/originals/ef/21/97/ef21971b0db425f0712fb7a6f5e786b8.jpg)
-Our basic design will be a potato gun launcher. The launcher will be made out of PVC piping. It will be ignited by hairspray and a MSR Piezo Ignitor. Our Pi will be attached to a capsule that will be put in the barrel of the gun. Our inspiration for the Pi capsule is the cylinders that move in tubes at drive through banks. Because the impact of our capsule with the ground willing likely be very strong we chose to make our capsule out of foam insulation. 
+Our basic design will be a potato gun launcher. The launcher will be made out of PVC piping. It will be ignited by hairspray and an MSR Piezo Ignitor. Our Pi will be attached to a capsule that will be put in the barrel of the gun. Our inspiration for the Pi capsule is the cylinders that move in tubes at drive through banks. Because the impact of our capsule with the ground will likely be very strong we chose to make our capsule out of foam insulation. We thought that more brittle materials such and acrylic would likely break on impact. The foam insulation would both survive the fall and protect the Raspberry Pi
 ## Materials
 -Pi
 
