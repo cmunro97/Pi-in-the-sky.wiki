@@ -33,7 +33,7 @@ Our basic design will be a potato gun launcher. The launcher will be made out of
 
 -Green insulation
 
-## Schedule n ,;''ou
+## Schedule 
 February 22 - Finish schedule 
 
 March 1 - Have started on code and solid works for capsule 
