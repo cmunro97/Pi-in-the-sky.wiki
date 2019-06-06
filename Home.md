@@ -34,27 +34,35 @@ Our basic design will be a potato gun launcher. The launcher will be made out of
 -Green insulation
 
 ## Schedule 
-February 22 - Finish schedule 
+February 22 - Start planning and research
 
-March 1 - Have started on code and solid works for capsule 
+March 1 - Know how to make a potato gun, continue planning
 
-March 8 - Continue on code and solid works for capsule 
+March 8 - make plan for capsule
 
-March 15 - Done with capsule continue on code 
+March 15 - create capsule parts in solid works
 
-March 22 - Continue on code and make any necessary tweaks to the capsule design
+March 22 - laser cut capsule and assemble
 
-March 27 - Continue on code
+March 27 - have capsule done
 
 March 28 - April 7 SPRING BREAK
 
-April 12 - Continue on code 
+April 12 - begin wiring
 
-April 14 - Make Potato Gun 
+April 19 - Finish wiring   
 
-April 19 - Finishing touches on code  
+April 26 - Start code
 
-April 26 - First test!!
+May 3 - test code with wiring
+
+May 10 - Finish code
+
+May 17 - First test
+
+May 24 - Start documentation 
+
+May 31 - Finish Documentation finish project
 
 
 ## Brainstorm ideas
