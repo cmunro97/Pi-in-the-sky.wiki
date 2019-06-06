@@ -1,6 +1,6 @@
 Welcome to the Pi-in-the-sky wiki!
 
-For our project, we will be launching a Raspberry Pi into the air. While it is in the air it will collect acceleration data. When it reaches the highest point of its arc it will make a noise.
+For our project, we will be launching a Raspberry Pi into the air. While it is in the air it will collect acceleration data. When it reaches the highest point of its arc an led light will blink on.
 
 # Planning
 ## Design
