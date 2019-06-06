@@ -38,23 +38,23 @@ February 22 - Start planning and research
 
 March 1 - Know how to make a potato gun, continue planning
 
-March 8 - make plan for capsule
+March 8 - Make plan for capsule
 
-March 15 - create capsule parts in solid works
+March 15 - Create capsule parts in solid works
 
-March 22 - laser cut capsule and assemble
+March 22 - Laser cut capsule and assemble
 
-March 27 - have capsule done
+March 27 - Have capsule done
 
 March 28 - April 7 SPRING BREAK
 
-April 12 - begin wiring
+April 12 - Begin wiring
 
 April 19 - Finish wiring   
 
 April 26 - Start code
 
-May 3 - test code with wiring
+May 3 - Test code with wiring
 
 May 10 - Finish code
 
@@ -62,7 +62,7 @@ May 17 - First test
 
 May 24 - Start documentation 
 
-May 31 - Finish Documentation finish project
+May 31 - Finish Documentation Finish project
 
 
 ## Brainstorm ideas
