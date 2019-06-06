@@ -73,4 +73,9 @@ May 31 - Finish Documentation Finish project
 ![](http://wiki.chssigma.com/images/thumb/4/4c/IMG_3469.jpg/450px-IMG_3469.jpg)
 
 
+# The Final Product 
+## Design Changes
 
+##Code
+
+##Photos
