@@ -74,8 +74,12 @@ May 31 - Finish Documentation Finish project
 
 
 # The Final Product 
-## Design Changes
+## Design 
 
-##Code
+## Materials
 
-##Photos
+## Code
+
+## Photos
+
+## Data
