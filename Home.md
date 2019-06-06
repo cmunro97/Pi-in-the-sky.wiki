@@ -77,6 +77,36 @@ May 31 - Finish Documentation Finish project
 ## Design 
 
 ## Materials
+Our original plan was to collect data using just the accelerometer. We ultimately decided to use both an accelerometer and a BMP 180 sensor which would tell us the pi's altitude. We added this because knowing the exact altitude would help us calculate the peak point of the pi's flight. We had also planned on using acrylic in our design as the lid to our capsule. We ended up using green insulation for the top and bottom of the capsule as well as the sides because it would be more cushioning.
+
+These were our final materials:
+-Pi
+
+-Accelerometer
+
+-Altimeter
+
+-Power Hub
+
+-Battery
+
+-Igniter
+
+-Nails
+
+-Hair Spray
+
+-2 inch PVC pipe
+
+-4 to 2 PVC reducer
+
+-4 inch PVC pipe
+
+-4 inch plug
+
+-Screws
+
+-Green insulation foam board
 
 ## Code
 
