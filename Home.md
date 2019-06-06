@@ -109,6 +109,7 @@ These were our final materials:
 -Green insulation foam board
 
 ## Code
+For this project, we took a step by step approach to writing our code which worked out quite well. The first part of the code we tackled was getting the BMP 180 sensor to work. This was fairly difficult because we had to download libraries on our pi in order to get it to be able to work. After some googling, we found [this website](https://thepihut.com/blogs/raspberry-pi-tutorials/18025084-sensors-pressure-temperature-and-altitude-with-the-bmp180) which had incredibly helpful instructions that walked us through the process.
 
     import Adafruit_BMP.BMP085 as BMP085 #this is necessary for using the BMP 180 sensor to find altitude
     import Adafruit_LSM303 #this is for the accelerometer
