@@ -139,7 +139,7 @@ while counter <= 60: #120
     counter = counter + 1
     time.sleep(.5) #.5
 
-f.close()
+    f.close()
 ## Photos
 
 ## Data
