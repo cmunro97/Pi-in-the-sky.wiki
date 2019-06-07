@@ -195,9 +195,6 @@ Here are the photos of our project!
 ![](http://wiki.chssigma.com/images/thumb/6/69/IMG_3709.jpg/200px-IMG_3709.jpg)
 ![](http://wiki.chssigma.com/images/thumb/d/dc/IMG_3711.jpg/200px-IMG_3711.jpg)
 ![](http://wiki.chssigma.com/images/thumb/1/11/IMG_3710.jpg/200px-IMG_3710.jpg)
-![](http://wiki.chssigma.com/images/thumb/3/30/IMG_3699.jpg/200px-IMG_3699.jpg)
-![](http://wiki.chssigma.com/images/thumb/4/4e/IMG_3695.jpg/200px-IMG_3695.jpg)
-![](http://wiki.chssigma.com/images/thumb/0/0b/IMG_3693.jpg/200px-IMG_3693.jpg)
 ![](http://wiki.chssigma.com/images/thumb/c/c4/IMG_3692.jpg/200px-IMG_3692.jpg)
 ![](http://wiki.chssigma.com/images/thumb/1/17/IMG_3691.jpg/200px-IMG_3691.jpg)
 ![](http://wiki.chssigma.com/images/thumb/a/aa/IMG_3689.jpg/200px-IMG_3689.jpg)
@@ -206,5 +203,8 @@ Here are the photos of our project!
 ![](http://wiki.chssigma.com/images/thumb/b/b7/IMG_3703.jpg/200px-IMG_3703.jpg)
 ![](http://wiki.chssigma.com/images/thumb/5/55/IMG_3686.jpg/200px-IMG_3686.jpg)
 ![](http://wiki.chssigma.com/images/thumb/1/1f/IMG_3704.jpg/200px-IMG_3704.jpg)
+![](http://wiki.chssigma.com/images/thumb/3/30/IMG_3699.jpg/200px-IMG_3699.jpg)
+![](http://wiki.chssigma.com/images/thumb/4/4e/IMG_3695.jpg/200px-IMG_3695.jpg)
+![](http://wiki.chssigma.com/images/thumb/0/0b/IMG_3693.jpg/200px-IMG_3693.jpg)
 ## Data
 
