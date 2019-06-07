@@ -10,7 +10,7 @@ For our project, we will be launching a Raspberry Pi into the air. While it is i
 
 Our basic design will be a potato gun launcher. The launcher will be made out of PVC piping. It will be ignited by hairspray and an MSR Piezo Ignitor. Our Pi will be attached to a capsule that will be put in the barrel of the gun. Our inspiration for the Pi capsule is the cylinders that move in tubes at drive-through banks. Because the impact of our capsule with the ground will likely be very strong we chose to make our capsule out of foam insulation. We thought that more brittle materials such and acrylic would likely break on impact. The foam insulation would both survive the fall and protect the Raspberry Pi.
 ## Materials
-* -Pi
+* Pi
 * Accelerometer
 * Power Hub
 * Battery
@@ -79,37 +79,22 @@ Our method of creating the capsule also shifted throughout the project. Our plan
 Our original plan was to collect data using just the accelerometer. We ultimately decided to use both an accelerometer and a BMP 180 sensor which would tell us the pi's altitude. We added this because knowing the exact altitude would help us calculate the peak point of the pi's flight. We had also planned on using acrylic in our design as the lid to our capsule. We ended up using green insulation for the top and bottom of the capsule as well as the sides because it would be more cushioning.
 
 These were our final materials:
--Pi
-
--Accelerometer
-
--Altimeter
-
--Power Hub
-
--Battery
-
--Igniter
-
--Purple Primer
-
--All Purpose Cement
-
--Nails
-
--Hair Spray
-
--2 inch PVC pipe
-
--4 to 2 PVC reducer
-
--4 inch PVC pipe
-
--4 inch plug
-
--Screws
-
--Green insulation foam board
+* Pi
+* Accelerometer
+* Altimeter
+* Power Hub
+* Battery
+* Igniter
+* Purple Primer
+* All Purpose Cement
+* Nails
+* Hair Spray (Tresemme brand)
+* 2 inch PVC pipe
+* 4 to 2 PVC reducer
+* 4 inch PVC pipe
+* 4 inch plug
+* Screws
+* Green insulation foam board
 
 ## Code
 For this project, we took a step by step approach to writing our code which worked out quite well. The first part of the code we tackled was getting the BMP 180 sensor to work. This was fairly difficult because we had to download libraries on our pi in order to get it to be able to work. After some googling, we found [this website](https://thepihut.com/blogs/raspberry-pi-tutorials/18025084-sensors-pressure-temperature-and-altitude-with-the-bmp180) which had incredibly helpful instructions that walked us through the process. We used the simple test code for the sensor to check our wiring. When that worked, we added a while statement so that it would run repeatedly as we needed for our project.
