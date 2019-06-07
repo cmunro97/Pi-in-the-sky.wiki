@@ -1,6 +1,6 @@
-Welcome to the Pi-in-the-sky wiki!
+Welcome to the Pi-in-the-sky wiki! All of our documentation for our Engineering 4 Pi in the Sky project can be found here. 
 
-For our project, we will be launching a Raspberry Pi into the air. While it is in the air it will collect acceleration data. When it reaches the highest point of its arc an led light will blink on.
+For our project, we will be launching a Raspberry Pi into the air. While it is in the air it will collect acceleration data. When it reaches the highest point of its arc an LED light will blink on.
 
 # Planning
 ## Design
