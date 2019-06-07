@@ -187,7 +187,8 @@ Throughout the course of this project (and the rest of the year as well) we had 
     f.close() #close the file
 ## Photos
 Here are the photos of our project!
-
+![](http://wiki.chssigma.com/images/thumb/d/d1/IMG_3718.jpg/300px-IMG_3718.jpg)
+![](http://wiki.chssigma.com/images/thumb/1/19/IMG_3715.jpg/300px-IMG_3715.jpg)
 ![](http://wiki.chssigma.com/images/thumb/0/0c/IMG_3706.jpg/200px-IMG_3706.jpg)
 ![](http://wiki.chssigma.com/images/thumb/2/22/IMG_3708.jpg/200px-IMG_3708.jpg)
 ![](http://wiki.chssigma.com/images/thumb/6/69/IMG_3709.jpg/200px-IMG_3709.jpg)
