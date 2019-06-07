@@ -92,6 +92,10 @@ These were our final materials:
 
 -Igniter
 
+-Purple Primer
+
+-All Purpose Cement
+
 -Nails
 
 -Hair Spray
