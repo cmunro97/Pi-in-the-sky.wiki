@@ -211,5 +211,10 @@ Here are the photos of our project!
 ![](http://wiki.chssigma.com/images/thumb/1/17/IMG_3691.jpg/200px-IMG_3691.jpg)
 ![](http://wiki.chssigma.com/images/thumb/0/0c/IMG_3706.jpg/200px-IMG_3706.jpg)
 
-## Data
+## Launching!
+Launching our potato gun led to lots of lessons learned. We first tested out our potato gun with a solid cylinder made from the same green foam board as our actual capsule. Our first attempt at a launch failed, as did our second and third. After googling "potato gun troubleshooting" we found out that a lot goes into having a successful launch. There needs to be the right amount of oxygen in the chamber as well as the right amount of fuel and the ignitor needs to be working. We likely hadn't sprayed enough hairspray for our first test; before our second test, our ignitor had detached from its screws. We soldered the ignitor to the screws so it would stay put and added more hairspray for the next test. It still didn't work, so for our fourth try, at the suggestion of someone on an internet forum, we blew into the chamber right after spraying the fuel. This time our cannon successfully launched and we learned that potato cannons make a ridiculously loud noise upon firing. We tested the cannon roughly 10 more times before our final launch (though we now used ear protection). However, our cannon still wasn't firing with perfect consistency. We figured out exactly why as we attempted our final launch. For our previous tests, we had been only lightly shaking the hairspray before using it, and sometimes we didn't shake it at all. It turned out that the magic formula for a working potato cannon was an intense shake of the hairspray canister for at least 3 seconds and then immediately spraying it into the canister for 5 seconds.
+
+Below is a link to the video of our final launch (Thanks to Dr. Shields for filming) !!
+
+[https://www.youtube.com/watch?v=NE0X5QpCsr8](https://www.youtube.com/watch?v=NE0X5QpCsr8)
 
