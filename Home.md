@@ -159,7 +159,7 @@ Throughout the course of this project (and the rest of the year as well) we had 
 
     counter = 1  #this establishes a counter
 
-    f = open("skydatafilefinal.txt", "w+") #open a file to write our data into
+    f = open("skydatafileboottest03.txt", "w+") #open a file to write our data into
     oldAlt = 0
     alt = 0
     time.sleep(60) #this delay gives us time to load the potato gun before the pi starts taking data
